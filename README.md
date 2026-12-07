@@ -6,7 +6,7 @@ A curated directory of invoicing and billing apps for freelancers and SMBs, open
 
 - [E-Invoicing Compliance (2)](#e-invoicing-compliance)
 - [Estimates & Quotes (1)](#estimates--quotes)
-- [Freelancer Billing (4)](#freelancer-billing)
+- [Freelancer Billing (5)](#freelancer-billing)
 - [Invoice APIs (4)](#invoice-apis)
 - [Invoicing Apps (8)](#invoicing-apps)
 - [Open-Source & Self-Hosted (9)](#open-source--self-hosted)
@@ -27,6 +27,7 @@ A curated directory of invoicing and billing apps for freelancers and SMBs, open
 - [Fiverr Workspace](https://workspace.fiverr.com/) - Freelancer business management suite (formerly AND CO) offering invoicing, contracts, time tracking, expense tracking, and tax tools. Free tier with core features; paid plan unlocks automation and integrations. ([Read more](/details/fiverr-workspace.md)) `Freemium` `Cloud` `Freelancer` `Tax` `Automation`
 - [Harvest](https://www.getharvest.com/) - Time tracking and invoicing software for teams and freelancers. Integrates with project management tools and converts tracked time into invoices. Free for single user with limited projects; paid plans for teams. ([Read more](/details/harvest.md)) `Freemium` `Cloud` `API` `Time Tracking` `Integrations`
 - [HoneyBook](https://www.honeybook.com/) - Client management and invoicing platform for creative freelancers and small service businesses. Combines contracts, questionnaires, scheduling, payments, and invoicing in one workflow. Subscription-based pricing. ([Read more](/details/honeybook.md)) `Paid` `Cloud` `Freelancer` `CRM` `Creative`
+- [Weft](https://wefthours.com/) - Time tracker and invoicing app for freelancers who bill by the hour. Runs in the browser and works offline, with no account: data stays on the user's device. Typeset PDF invoices with a payment QR code, plus XRechnung and ZUGFeRD e-invoices. Tracking is free; invoicing is a one-time purchase. ([Read more](/details/weft.md)) `Freemium` `Freelancer` `Time Tracking` `Multi-Currency` `VAT`
 
 ## Invoice APIs
 
